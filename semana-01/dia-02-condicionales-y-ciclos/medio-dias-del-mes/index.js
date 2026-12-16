@@ -17,3 +17,4 @@ if (mesTexto.trim() === "" || Number.isNaN(mes)) {
 } else if (!Number.isInteger(anio) || anio < 1) {
   error = "el año debe ser un entero positivo";
 }
+
